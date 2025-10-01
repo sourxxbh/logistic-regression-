@@ -9,12 +9,10 @@ This project uses a Logistic Regression model to predict house purchase decision
 ## How to Use
 
 1.  **Clone the repo:**
-    `git clone https://github.com/your-username/your-repo-name.git`
-2.  **Install the good stuff:**
-    `pip install -r requirements.txt`
-3.  **Open the notebook:**
+    `git clone https://github.com/sourxxbh/logistic-regression-.git`
+2.  **Open the notebook:**
     `jupyter notebook "logistic regre.ipynb"`
-4.  **Run the cells:**
+3.  **Run the cells:**
     Click "Run All" and watch the magic happen. Or, you know, the code execute.
 
 ## The Notebook: A Magical Journey
